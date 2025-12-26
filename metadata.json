@@ -1,0 +1,7 @@
+{
+  "name": "Dr. Hasan Mahmud Portfolio",
+  "description": "Professional portfolio and research hub for Dr. Hasan Mahmud, PhD, Director of Innovation at Bangladesh Energy & Power Research Council.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
